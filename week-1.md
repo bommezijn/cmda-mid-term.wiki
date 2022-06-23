@@ -1,5 +1,4 @@
-## week 1
-
+# week 1
 Introductie week, de week begon met het eerste contactpunt leggen met de opdrachtgever, hierin werdt duidelijk wat de opdracht precies zou gaan worden en met wie wij te maken zouden hebben. Voor dit contactpunt hebben wij een debriefing geschreven die je kan vinden als een bijlage en notities geschreven tijdens dit contactpunt.
 
 [Debrief Voorbereiding](https://sha-na.notion.site/23-05-22-Debrief-voorbereiding-e565135f71df4aa9bde4151c37da706c)

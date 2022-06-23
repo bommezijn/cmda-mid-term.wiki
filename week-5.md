@@ -1,4 +1,4 @@
-### Week 5
+# Week 5
 
 De laatste week van de meesterproef, Deze week moesten wij echt afronden en de componenten samenvoegen. Nadeel hiervan is dat we ook een vertaalslag moesten maken van component based naar (prismic) slice based. Hier heb ik voornamelijk aan gewerkt. Het had wel hier en daar een iteratie nodig omdat de styling afhankelijk was van bepaalde content of niet samenwerkt met prismic slices.
 

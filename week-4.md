@@ -1,4 +1,4 @@
-### Week 4
+# Week 4
 Een week waar we eigenlijk eindelijk goed aan de slag konden gaan, er stond een design waar wij wel content mee konden zijn.
 <details>
 <summary><strong>Lange screenshot van het nieuwe ontwerp</strong></summary>

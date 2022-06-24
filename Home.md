@@ -4,6 +4,7 @@ Dit is mijn product biografie en waar ik mijn kennis binnen de casus mid-term ac
 
 - [debrief](https://github.com/bommezijn/cmda-mid-term/wiki/debriefing)
 - [reflectie per vak](https://github.com/bommezijn/cmda-mid-term/wiki/reflectie)
+- [Meta Techstack](https://github.com/bommezijn/cmda-mid-term/wiki/meta)
 
 ### Wekelijkse progressie
 - [Week 1](https://github.com/bommezijn/cmda-mid-term/wiki/week-1)
